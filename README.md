@@ -8,7 +8,7 @@
 
 | Your assistant | One step |
 |---|---|
-| Claude Desktop | [Download Kanti Voice](https://github.com/kantiai/kanti-tts-mcp/releases/download/v1.0.2/kanti-voice-1.0.1.mcpb) and open the file |
+| Claude Desktop | [Download Kanti Voice](https://github.com/kantiai/kanti-tts-mcp/releases/download/desktop-1.0.1/kanti-voice-1.0.1.mcpb) and open the file |
 | Cursor | [Add to Cursor](https://cursor.com/en/install-mcp?name=kanti-tts&config=eyJjb21tYW5kIjogIm5weCIsICJhcmdzIjogWyIteSIsICJrYW50aS10dHMtbWNwIl19) |
 | VS Code | [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=kanti-tts&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22kanti-tts-mcp%22%5D%7D) |
 | Claude Code | `claude mcp add kanti-tts -- npx -y kanti-tts-mcp` |

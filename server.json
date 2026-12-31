@@ -8,7 +8,7 @@
     "url": "https://github.com/kantiai/kanti-tts-mcp",
     "source": "github"
   },
-  "version": "1.0.3",
+  "version": "1.0.4",
   "packages": [
     {
       "registryType": "npm",
@@ -30,7 +30,7 @@
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/kantiai/kanti-tts-mcp/releases/download/v1.0.2/kanti-voice-1.0.1.mcpb",
+      "identifier": "https://github.com/kantiai/kanti-tts-mcp/releases/download/desktop-1.0.1/kanti-voice-1.0.1.mcpb",
       "fileSha256": "67a35327dac1bfbe2638c244bcb33fe5ac0182dda99bfd08470c19b0c00dbbf9",
       "transport": {
         "type": "stdio"
