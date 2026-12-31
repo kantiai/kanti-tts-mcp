@@ -1,0 +1,16 @@
+name: Gemini CLI extension
+on: [push, workflow_dispatch]
+permissions: {contents: read}
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '24'}
+      - run: npm install -g @google/gemini-cli
+      - run: gemini extensions validate .
+      - name: Install as a person would
+        run: |
+          gemini extensions install https://github.com/kantiai/kanti-tts-mcp --consent
+          gemini extensions list 2>&1 | tee list.txt && grep -q kanti-voice list.txt

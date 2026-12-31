@@ -32,6 +32,8 @@ Without uv, run `pip install kanti-tts-mcp` and use `kanti-tts-mcp` as the comma
 
 In Claude Code you can also add it as a plugin: `/plugin marketplace add kantiai/claude-plugins`, then `/plugin install kanti-voice@kantiai`.
 
+In Gemini CLI, run `gemini extensions install https://github.com/kantiai/kanti-tts-mcp`.
+
 Then ask: "Say out loud when the tests are done."
 
 ## Tools

@@ -1,0 +1,8 @@
+{
+  "name": "kanti-voice",
+  "version": "1.0.1",
+  "description": "Gemini says things out loud on your computer: when the tests are done, or a summary while you make coffee. A small offline English voice, no API key.",
+  "mcpServers": {
+    "kanti-tts": {"command": "npx", "args": ["-y", "kanti-tts-mcp@1"]}
+  }
+}
