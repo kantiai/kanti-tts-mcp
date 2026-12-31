@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kantiai/kanti-tts",
+  "title": "Kanti TTS",
+  "description": "Offline text to speech: assistants speak out loud with a 254 KB English voice. No API key.",
+  "websiteUrl": "https://kantiai.com/?utm_source=mcp&utm_medium=listing",
+  "repository": {
+    "url": "https://github.com/kantiai/kanti-tts-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "kanti-tts-mcp",
+      "version": "1.0.1",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

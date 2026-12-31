@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "kanti-tts": {
+      "command": "python3",
+      "args": ["/path/to/kanti-sdk/languages/mcp-server/kanti_mcp.py"],
+      "env": {
+        "KANTI_LIB": "/path/to/kanti-sdk/languages/c/build/libkanti.dylib"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+# kanti-tts-mcp
+
+**A small English voice that speaks offline, 254 KB.** This MCP server lets Claude, Cursor, VS Code and other AI assistants say things out loud on your computer or save them as a WAV. Text to speech (TTS) with no API key, no account and no cloud.
+
+[Hear it at kantiai.com](https://kantiai.com/?utm_source=mcp&utm_medium=listing) · [All toolkits](https://github.com/kantiai/kanti-sdk) · [A voice of your own](https://kantiai.com/for-products/)
+
+## Install
+
+With [uv](https://docs.astral.sh/uv/), add this to the MCP settings of your assistant:
+
+```json
+{
+  "mcpServers": {
+    "kanti-tts": { "command": "uvx", "args": ["kanti-tts-mcp"] }
+  }
+}
+```
+
+In Claude Code, run `claude mcp add kanti-tts -- uvx kanti-tts-mcp`.
+
+Without uv, run `pip install kanti-tts-mcp` and use `kanti-tts-mcp` as the command. It needs Python 3.10 or later on macOS, Linux or Windows.
+
+Then ask: "Say out loud when the tests are done."
+
+## Tools
+
+- `speak(text, seed?, dry_run?)` says the text through your speakers (`afplay`, `paplay`, `aplay` or Windows sound).
+- `synthesize_wav(text, output_path?, seed?)` writes a 24 kHz mono WAV, or returns it as base64.
+- `voice_info()` returns the voice name, version, sample rate (`24000`) and default seed.
+
+The voice speaks English only.
+
+## Build from source and test
+
+```sh
+git clone https://github.com/kantiai/kanti-tts-mcp
+cd kanti-tts-mcp
+pip install .
+python test/test_mcp.py kanti_mcp.py - test/sentences.txt test/expected.txt
+```
+
+The test speaks 50 sentences and compares every sample. The C source of the engine and the voice is in [kanti-tts](https://github.com/kantiai/kanti-tts).
+
+## Licence
+
+Apache-2.0. Keep `LICENSE`, `NOTICE`, and `CMUDICT-LICENSE` with every distribution.
+
+<!-- mcp-name: io.github.kantiai/kanti-tts -->

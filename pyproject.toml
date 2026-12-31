@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kanti-tts-mcp"
+version = "1.0.1"
+description = "Offline text to speech MCP server: AI assistants speak out loud with a 254 KB English voice. No API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "CMUDICT-LICENSE"]
+authors = [{ name = "Kanti AI", email = "desk@kantiai.com" }]
+keywords = ["mcp", "model context protocol", "tts", "text to speech", "speech", "voice", "offline", "claude", "accessibility"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: MacOS",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = ["kanti-tts>=1.0.1"]
+
+[project.scripts]
+kanti-tts-mcp = "kanti_mcp:main"
+
+[project.urls]
+Homepage = "https://kantiai.com/?utm_source=pypi&utm_medium=listing"
+Source = "https://github.com/kantiai/kanti-tts-mcp"
+Issues = "https://github.com/kantiai/kanti-tts-mcp/issues"
+
+[tool.setuptools]
+py-modules = ["kanti_mcp"]
