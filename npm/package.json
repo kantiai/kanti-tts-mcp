@@ -1,0 +1,17 @@
+{
+  "name": "kanti-tts-mcp",
+  "version": "1.0.1",
+  "description": "MCP server that lets Claude, Cursor and other AI assistants speak out loud. Offline text to speech with a small English voice, no API key.",
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "tts", "text-to-speech", "speech", "voice", "offline", "claude", "claude-code", "cursor", "ai-assistant", "accessibility"],
+  "mcpName": "io.github.kantiai/kanti-tts",
+  "homepage": "https://kantiai.com/?utm_source=npm-mcp&utm_medium=listing",
+  "repository": {"type": "git", "url": "git+https://github.com/kantiai/kanti-tts-mcp.git", "directory": "npm"},
+  "bugs": "https://github.com/kantiai/kanti-tts-mcp/issues",
+  "author": "Kanti AI (https://kantiai.com)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {"kanti-tts-mcp": "server.js"},
+  "files": ["server.js", "README.md", "LICENSE", "NOTICE", "CMUDICT-LICENSE"],
+  "engines": {"node": ">=18"},
+  "dependencies": {"kanti-tts": "^1.0.1"}
+}

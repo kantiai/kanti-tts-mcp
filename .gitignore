@@ -24,3 +24,6 @@ build-cmake/
 !games/solar2d/plugin/kanti.so
 !games/unity/Assets/KantiTiny/Runtime/Plugins/**
 !games/gmod/addon/sound/kanti/*.wav
+node_modules/
+package-lock.json
+__pycache__/

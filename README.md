@@ -6,7 +6,17 @@
 
 ## Install
 
-With [uv](https://docs.astral.sh/uv/), add this to the MCP settings of your assistant:
+With Node 18 or later, in Claude Code run `claude mcp add kanti-tts -- npx -y kanti-tts-mcp`. For other assistants add this to the MCP settings:
+
+```json
+{
+  "mcpServers": {
+    "kanti-tts": { "command": "npx", "args": ["-y", "kanti-tts-mcp"] }
+  }
+}
+```
+
+With [uv](https://docs.astral.sh/uv/) instead of Node, add this to the MCP settings of your assistant:
 
 ```json
 {
