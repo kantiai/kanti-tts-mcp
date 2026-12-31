@@ -6,7 +6,16 @@
 
 ## Install
 
-With Node 18 or later, in Claude Code run `claude mcp add kanti-tts -- npx -y kanti-tts-mcp`. For other assistants add this to the MCP settings:
+| Your assistant | One step |
+|---|---|
+| Claude Desktop | [Download Kanti Voice](https://github.com/kantiai/kanti-tts-mcp/releases/download/v1.0.2/kanti-voice-1.0.1.mcpb) and open the file |
+| Cursor | [Add to Cursor](https://cursor.com/en/install-mcp?name=kanti-tts&config=eyJjb21tYW5kIjogIm5weCIsICJhcmdzIjogWyIteSIsICJrYW50aS10dHMtbWNwIl19) |
+| VS Code | [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=kanti-tts&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22kanti-tts-mcp%22%5D%7D) |
+| Claude Code | `claude mcp add kanti-tts -- npx -y kanti-tts-mcp` |
+| Gemini CLI | `gemini extensions install https://github.com/kantiai/kanti-tts-mcp` |
+| Codex | `codex mcp add kanti-tts -- npx -y kanti-tts-mcp` |
+
+All of these except Claude Desktop need Node 18 or later. For other assistants add this to the MCP settings:
 
 ```json
 {
@@ -32,13 +41,11 @@ Without uv, run `pip install kanti-tts-mcp` and use `kanti-tts-mcp` as the comma
 
 In Claude Code you can also add it as a plugin: `/plugin marketplace add kantiai/claude-plugins`, then `/plugin install kanti-voice@kantiai`.
 
-In Gemini CLI, run `gemini extensions install https://github.com/kantiai/kanti-tts-mcp`.
-
 Then ask: "Say out loud when the tests are done."
 
 ## Tools
 
-- `speak(text, seed?, dry_run?)` says the text through your speakers (`afplay`, `paplay`, `aplay` or Windows sound).
+- `speak(text, seed?, dry_run?)` says the text through your speakers (`afplay` on a Mac, `aplay` on Linux, or Windows sound).
 - `synthesize_wav(text, output_path?, seed?)` writes a 24 kHz mono WAV, or returns it as base64.
 - `voice_info()` returns the voice name, version, sample rate (`24000`) and default seed.
 

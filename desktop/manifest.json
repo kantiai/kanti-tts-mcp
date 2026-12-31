@@ -1,0 +1,26 @@
+{
+  "manifest_version": "0.3",
+  "name": "kanti-tts",
+  "display_name": "Kanti Voice",
+  "version": "1.0.1",
+  "description": "Claude speaks out loud on your computer, or saves speech as a sound file. A small offline English voice, no API key.",
+  "long_description": "Ask Claude to read you a summary, or to say your shopping list out loud. The voice runs on your own computer, so your text does not go to a speech service. It speaks English only.\n\nHear it at https://kantiai.com/?utm_source=claude-desktop&utm_medium=listing",
+  "author": {"name": "Kanti AI", "email": "desk@kantiai.com", "url": "https://kantiai.com/"},
+  "repository": {"type": "git", "url": "https://github.com/kantiai/kanti-tts-mcp"},
+  "homepage": "https://kantiai.com/?utm_source=claude-desktop&utm_medium=listing",
+  "support": "https://github.com/kantiai/kanti-tts-mcp/issues",
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {"command": "node", "args": ["${__dirname}/server/index.js"]}
+  },
+  "tools": [
+    {"name": "speak", "description": "Say English text out loud on this computer"},
+    {"name": "synthesize_wav", "description": "Save speech as a WAV file"},
+    {"name": "voice_info", "description": "The voice name, version and sample rate"}
+  ],
+  "keywords": ["tts", "text-to-speech", "voice", "speech", "offline", "accessibility"],
+  "license": "Apache-2.0",
+  "compatibility": {"platforms": ["darwin", "win32", "linux"], "runtimes": {"node": ">=18"}}
+}
