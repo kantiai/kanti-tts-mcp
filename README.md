@@ -30,6 +30,8 @@ In Claude Code, run `claude mcp add kanti-tts -- uvx kanti-tts-mcp`.
 
 Without uv, run `pip install kanti-tts-mcp` and use `kanti-tts-mcp` as the command. It needs Python 3.10 or later on macOS, Linux or Windows.
 
+In Claude Code you can also add it as a plugin: `/plugin marketplace add kantiai/claude-plugins`, then `/plugin install kanti-voice@kantiai`.
+
 Then ask: "Say out loud when the tests are done."
 
 ## Tools
@@ -50,6 +52,12 @@ python test/test_mcp.py kanti_mcp.py - test/sentences.txt test/expected.txt
 ```
 
 The test speaks 50 sentences and compares every sample. The C source of the engine and the voice is in [kanti-tts](https://github.com/kantiai/kanti-tts).
+
+## On Glama
+
+[![kanti-tts-mcp on Glama](https://glama.ai/mcp/servers/kantiai/kanti-tts-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kantiai/kanti-tts-mcp)
+
+On [its Glama page](https://glama.ai/mcp/servers/kantiai/kanti-tts-mcp) you can read what each tool does, see its quality score and try the server in the MCP Inspector before you install it.
 
 ## Licence
 
