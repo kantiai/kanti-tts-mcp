@@ -13,5 +13,5 @@
   "bin": {"kanti-tts-mcp": "server.js"},
   "files": ["server.js", "README.md", "LICENSE", "NOTICE", "CMUDICT-LICENSE"],
   "engines": {"node": ">=18"},
-  "dependencies": {"kanti-tts": "^1.0.1"}
+  "dependencies": {"kanti-tts": "^1.1.1"}
 }
